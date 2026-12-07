@@ -16,7 +16,7 @@ export const site = {
 // Put your photos in /public/images using these file names (or change the paths).
 // If a file is missing, a bamboo-pattern placeholder appears instead of a broken image.
 export const images = {
-  hero: '/images/hero.jpg',
+  hero: '/images/banner.png',
   about: '/images/about.png',
   cta: '/images/cta.png',
 }
