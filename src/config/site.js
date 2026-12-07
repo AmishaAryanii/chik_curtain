@@ -1,13 +1,13 @@
 // ============ EDIT EVERYTHING BUSINESS-RELATED HERE ============
 export const site = {
-  brand: 'Natura Chik',
+  brand: '/images/logo.png',
   tagline: 'Chik curtains & safety nets',
   description: 'Stylish, durable and functional Chik curtains, bamboo blinds and pigeon safety nets for homes, balconies and commercial spaces.',
-  phone: '+91XXXXXXXXXX',          // used in tel: link
-  phoneDisplay: '+91 XXXXX XXXXX',
-  whatsapp: '91XXXXXXXXXX',        // digits only, used in wa.me link
-  whatsappDisplay: '+91 XXXXX XXXXX',
-  address: 'Your Shop Address, Area, City, State – PIN',
+  phone: '+919821628243',          // used in tel: link
+  phoneDisplay: '+919821628243',
+  whatsapp: '919821628243',        // digits only, used in wa.me link
+  whatsappDisplay: '+919821628243',
+  address: 'Galaxy Diamond Plaza, C 1A, Haibatpur, Sector 4, Greater Noida',
   hours: 'Mon – Sat: 9:00 AM – 7:00 PM · Sun: By appointment',
   socials: { facebook: '#', instagram: '#', youtube: '#' },
   defaultMessage: 'Hello! I would like to enquire about your products.',
@@ -21,7 +21,7 @@ export const images = {
   cta: '/images/cta.png',
 }
 
-export const nav = ['Home', 'About', 'Products', 'Benefits', 'Gallery', 'Contact']
+export const nav = ['Home', 'About', 'Products', 'Benefits', 'Gallery',]
 
 export const products = [
   { title: 'Traditional Chik Curtains', img: '/images/img1.jpeg', alt: 'Natural bamboo Chik curtain on a window',

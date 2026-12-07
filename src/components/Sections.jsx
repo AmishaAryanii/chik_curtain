@@ -178,8 +178,11 @@ export function Footer() {
     <footer id="contact" className="scroll-mt-20 bg-charcoal pb-28 pt-16 text-white/75 md:pb-10">
       <div className="mx-auto grid max-w-7xl gap-10 px-5 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <div>
-          <div className="flex items-center gap-2.5"><span className="grid h-10 w-10 place-items-center rounded-lg bg-gold text-forest"><Leaf size={20} /></span><span className="font-display text-xl text-white">{site.brand}</span></div>
-          <p className="mt-4 text-sm leading-relaxed">{site.description}</p>
+          <img
+    src={site.brand}
+    alt="DEVRAJ CHIK PARDA"
+    className="h-12 sm:h-14 w-auto object-contain"
+  />          <p className="mt-4 text-sm leading-relaxed">{site.description}</p>
         </div>
         <div>
           <h3 className="mb-4 text-lg text-white">Quick Links</h3>
