@@ -206,7 +206,7 @@ export function Footer() {
           </div>
         </div>
       </div>
-      <p className="mx-auto mt-12 max-w-7xl border-t border-white/10 px-5 pt-6 text-xs lg:px-8">© {new Date().getFullYear()} {site.brand}. All rights reserved.</p>
+      <p className="mx-auto mt-12 max-w-7xl border-t border-white/10 px-5 pt-6 text-xs lg:px-8">© {new Date().getFullYear()} <span className="font-semibold">Devraj Chik Parda</span>. All rights reserved.</p>
     </footer>
   )
 }
